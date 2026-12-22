@@ -1,0 +1,11 @@
+# tobias-henry-builds local ignores (0e6bc5)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+coverage.xml
+*.log
